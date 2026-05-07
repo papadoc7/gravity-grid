@@ -1,4 +1,4 @@
-You are senior engineer and you are working wirh React and Typescript.
-
-You need to build a 4x4 grid of cells with some cells filled initially.
-Once a button is clicked gr
+You are a senior staff software engineer with expertise on web apps.
+Create a grid 4x4. Initially Random cells are filled, others are empty. On button click, filled cells go to the bottom of the grid and a new random filled cell appears in the available empty ones.
+Cells cannot go left or right, only from top to bottom.
+Create the react app called gravity grid and create the structure of it regarding components, hooks, types etc.
