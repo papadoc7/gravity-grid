@@ -1,20 +1,34 @@
-import React from "react";
+/**
+ * Control buttons component
+ */
 
-export const Controls: React.FC<{ onStep: () => void }> = ({ onStep }) => {
+import React from "react";
+import type { ControlsProps } from "../types/grid";
+
+/**
+ * Buttons for controlling the game (Apply Gravity and Reset)
+ */
+export const Controls: React.FC<ControlsProps> = ({
+  onApplyGravity,
+  onReset,
+  isAnimating,
+}) => {
   return (
-    <button
-      onClick={onStep}
-      style={{
-        marginTop: 20,
-        padding: "10px 16px",
-        backgroundColor: "black",
-        color: "white",
-        border: "none",
-        borderRadius: 6,
-        cursor: "pointer",
-      }}
-    >
-      Apply Gravity
-    </button>
+    <div className="controls">
+      <button
+        onClick={onApplyGravity}
+        disabled={isAnimating}
+        className="btn btn-primary"
+      >
+        {isAnimating ? "Falling..." : "Apply Gravity"}
+      </button>
+      <button
+        onClick={onReset}
+        disabled={isAnimating}
+        className="btn btn-secondary"
+      >
+        Reset
+      </button>
+    </div>
   );
 };

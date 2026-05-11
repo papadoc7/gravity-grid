@@ -1,10 +1,9 @@
-// import "./App.css";
-import { GridLayout } from "./components/GridLayout";
+import { GravityGrid } from "./components/GravityGrid";
 
 function App() {
   return (
     <>
-      <GridLayout />
+      <GravityGrid />
     </>
   );
 }
